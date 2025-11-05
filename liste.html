@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Liste des concerts</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="accueil.html" class="logo">Concert SDM</a>
+                <ul>
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="liste.html">Liste des concerts</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>Liste des concerts</h1>
+            <div class="list-controls">
+                <input id="item-input" type="text" placeholder="Ajouter un concert...">
+                <button id="add-item">Ajouter</button>
+            </div>
+            <ul id="concert-list"></ul>
+        </main>
+
+        <footer>
+            <small>© <span id="year"></span> Andréas Giacomello</small>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

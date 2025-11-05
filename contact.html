@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="accueil.html" class="logo">Concert SDM</a>
+                <ul>
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="liste.html">Liste des concerts</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h1>Contact pour les billets</h1>
+
+            <form id="contact-form" action="#" method="post">
+                <div class="form-row">
+                    <label for="nom">Nom</label>
+                    <input id="nom" type="text" name="nom" placeholder="Nom">
+                </div>
+
+                <div class="form-row">
+                    <label for="prenom">Prénom</label>
+                    <input id="prenom" type="text" name="prenom" placeholder="Prénom">
+                </div>
+
+                <fieldset id="genre-fieldset" class="form-row">
+                    <legend>Genre</legend>
+                    <label><input type="radio" name="genre" value="H"> Homme</label>
+                    <label><input type="radio" name="genre" value="F"> Femme</label>
+                    <label><input type="radio" name="genre" value="A"> Autre</label>
+                </fieldset>
+
+                <div class="form-row">
+                    <label for="age">Âge</label>
+                    <input id="age" type="number" name="age" min="0" placeholder="Âge">
+                </div>
+
+                <div class="form-row">
+                    <label for="interet">Intérêt</label>
+                    <select id="interet" name="interet">
+                        <option value="">— Choisir —</option>
+                        <option value="rap">Rap</option>
+                        <option value="rnb">R&B</option>
+                        <option value="pop">Pop</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label>
+                        <input id="cgu" type="checkbox" name="cgu"> J’accepte les conditions
+                    </label>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit">Envoyer</button>
+                </div>
+            </form>
+        </main>
+        <footer>
+            <small>© <span id="year"></span> Andréas Giacomello</small>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

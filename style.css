@@ -1,0 +1,214 @@
+#logo {
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+    nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px;
+}
+
+main {
+    padding: 10px;
+    text-align: center;
+    flex: 1;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button {
+    background-color: #fff;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+nav .logo {
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color .2s ease, color .2s ease;
+}
+
+nav ul li a:hover {
+    text-decoration: none;
+    background-color: #222;
+}
+
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+small {
+    color: #fff;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px;
+}
+
+nav .logo {
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 6px 10px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #000;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    transition: background-color .2s ease, color .2s ease, transform .05s ease;
+}
+.btn:hover { background-color: #000; color: #fff; transform: translateY(-1px); }
+
+.list-controls {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin: 12px 0 16px;
+}
+
+#concert-list {
+    max-width: 720px;
+    margin: 0 auto;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+.list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.delete-btn {
+    padding: 4px 8px;
+}
+
+form { max-width: 720px; margin: 0 auto; text-align: left; }
+.form-row { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+.form-actions { text-align: right; }
+input[type="text"], input[type="number"], input[type="tel"], select { padding: 10px 12px; border-radius: 8px; border: 1px solid #333; background: #0b0b0b; color: #fff; outline: none; transition: border-color .15s ease, box-shadow .15s ease; }
+input[type="text"]:focus, input[type="number"]:focus, input[type="tel"]:focus, select:focus { border-color: #6c5ce7; box-shadow: 0 0 0 3px rgba(108,92,231,.2); }
+fieldset { border: 1px solid #444; padding: 10px 12px; border-radius: 6px; }
+legend { padding: 0 6px; }
+.invalid { outline: 2px solid #e84118; }
+
+.form-card { background: #0a0a0a; border: 1px solid #191919; border-radius: 12px; padding: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+
+.form-actions button,
+button { border: 1px solid #222; transition: background-color .2s ease, color .2s ease, transform .05s ease; }
+.form-actions button:hover,
+button:hover { transform: translateY(-1px); }
+
+#accueil {
+    max-width: 960px;
+    margin: 32px auto 16px;
+    padding: 0 16px;
+}
+
+#accueil h1 {
+    font-size: 2.4rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+#accueil p {
+    color: #cccccc;
+    font-size: 1.05rem;
+    margin: 8px 0 16px;
+}
+
+#accueil img {
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    margin: 10px 0 18px;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+#accueil .btn {
+    margin-top: 6px;
+}
+
+@media (min-width: 768px) {
+    #accueil h1 { font-size: 2.8rem; }
+}
